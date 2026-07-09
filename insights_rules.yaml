@@ -1,0 +1,159 @@
+# insights_rules.yaml — all Observation and Product-Suggestion rules live here.
+# Edit these over time WITHOUT touching code. Each rule is evaluated against a
+# borrower's signals, scores (ML-adjusted), tier, band and confidence.
+#
+# Condition mini-language (kept simple and readable):
+#   field  op  value      e.g.  D1.filing_punctuality  >=  90
+# Fields available:
+#   Dx.<signal>            raw signal (e.g. D2.surplus_ratio, D3.payer_concentration)
+#   score.Dx               ML-adjusted sub-score 0-100 (e.g. score.D2)
+#   score.composite        composite score
+#   meta.tier              1 / 2 / 3
+#   band                   "A"/"B"/"C"/"D"
+#   confidence             "high"/"medium"/"indicative"
+#   gates_fired            true / false
+# Operators: >=  <=  >  <  ==  !=
+# A rule fires when ALL its conditions are true.
+
+version: "1.0"
+
+# ---------------- OBSERVATIONS ----------------
+# tag drives the colour: STRENGTH(green) WATCH(amber) RISK(red) ACTION(red) NOTE(grey)
+# {placeholders} are filled from the same fields (formatted).
+observations:
+
+  # ---- Fraud / gate observations (highest priority) ----
+  - id: obs_gate_recon
+    when: ["gates_fired == true"]
+    tag: RISK
+    text: "Declared GST turnover not supported by banked credits — significant diversion or over-declaration risk."
+
+  - id: obs_gate_cycle
+    when: ["gates_fired == true", "D5.circular_flow_share >= 0.10"]
+    tag: RISK
+    text: "Circular fund flows detected in UPI activity — possible turnover inflation."
+
+  - id: obs_gate_action
+    when: ["gates_fired == true"]
+    tag: ACTION
+    text: "Do not proceed on current data. Refer to fraud / verification team."
+    stop_others: true          # after all gate notes, skip normal observations
+
+  # ---- Strengths ----
+  - id: obs_filing_strong
+    when: ["D1.filing_punctuality >= 90"]
+    tag: STRENGTH
+    text: "Disciplined GST compliance ({D1.filing_punctuality:.0f}% filed on time) — reliable reporting behaviour."
+
+  - id: obs_recon_strong
+    when: ["D5.reconciliation_ratio >= 0.80"]
+    tag: STRENGTH
+    text: "Declared turnover reconciles well with banked credits — low diversion risk."
+
+  - id: obs_surplus_strong
+    when: ["D2.surplus_ratio >= 0.10"]
+    tag: STRENGTH
+    text: "Healthy operating surplus (~{D2.surplus_ratio_pct:.0f}% of inflows) — comfortable debt-servicing capacity."
+
+  - id: obs_network_strong
+    when: ["D3.counterparty_count >= 25"]
+    tag: STRENGTH
+    text: "Broad customer base ({D3.counterparty_count:.0f} active payers) — revenue not dependent on a few buyers."
+
+  - id: obs_score_strong
+    when: ["score.composite >= 80"]
+    tag: STRENGTH
+    text: "Strong overall health score ({score.composite:.0f}/100) after ML-adjusted review."
+
+  # ---- Watch-points ----
+  - id: obs_bounce_watch
+    when: ["D2.bounce_incidents >= 1", "D2.bounce_incidents < 4"]
+    tag: WATCH
+    text: "{D2.bounce_incidents:.0f} cheque return(s) in the period — monitor account conduct; not disqualifying at this level."
+
+  - id: obs_bounce_risk
+    when: ["D2.bounce_incidents >= 4"]
+    tag: RISK
+    text: "Frequent cheque returns ({D2.bounce_incidents:.0f}) — serious conduct concern; cap exposure."
+
+  - id: obs_filing_watch
+    when: ["D1.filing_punctuality < 90"]
+    tag: WATCH
+    text: "GST filing occasionally late ({D1.filing_punctuality:.0f}% on time) — seek explanation for delays."
+
+  - id: obs_concentration_watch
+    when: ["D3.payer_concentration > 0.5"]
+    tag: WATCH
+    text: "Customer concentration elevated (top-5 payers ~{D3.payer_concentration_pct:.0f}% of receipts) — buyer-dependency risk."
+
+  - id: obs_thin_surplus
+    when: ["D2.surplus_ratio < 0.06"]
+    tag: WATCH
+    text: "Thin operating surplus — limited cushion; size the facility conservatively."
+
+  - id: obs_tier3_note
+    when: ["meta.tier == 3"]
+    tag: NOTE
+    text: "Sub-GST-threshold micro unit — assessment is indicative; start small and let conduct build the file."
+
+observations_fallback:
+  tag: STRENGTH
+  text: "Clean profile across all dimensions — well-suited for a standard facility."
+
+
+# ---------------- PRODUCTS ----------------
+# Each product rule: conditions + product name + rule-based rationale template.
+# First matching rules (up to max_suggestions) are returned. Order = priority.
+products:
+  max_suggestions: 2
+
+  catalogue:
+    - id: prod_none
+      when: ["gates_fired == true"]
+      name: "No product — refer to fraud / verification review"
+      rationale: "Application shows turnover-banking mismatch and/or circular flows; ineligible until verified."
+      stop_others: true
+
+    - id: prod_wc_cc
+      when: ["band == A", "meta.tier == 1"]
+      name: "MSME Working Capital — Cash Credit Line"
+      rationale: "Strong, established profile with full data (score {score.composite:.0f}/100) — supports a revolving working-capital line at the requested limit."
+
+    - id: prod_equipment
+      when: ["band == A", "D2._emi_ratio < 0.20"]
+      name: "Equipment / Machinery Finance"
+      rationale: "Low existing debt burden leaves headroom for asset-backed expansion finance."
+
+    - id: prod_term_cgt
+      when: ["band == B", "meta.tier == 2"]
+      name: "MSME Term Loan (CGTMSE-backed, collateral-free)"
+      rationale: "Viable but thin-file / limited collateral — a CGTMSE-backed term loan matches the risk while enabling approval."
+
+    - id: prod_wc_modest
+      when: ["band == B", "meta.tier == 2", "D2.surplus_ratio >= 0.08"]
+      name: "MSME Working Capital — Cash Credit Line (modest)"
+      rationale: "Steady banked receipts and positive surplus also support a modest working-capital line for day-to-day needs."
+
+    - id: prod_micro_od
+      when: ["meta.tier == 3"]
+      name: "Micro-Enterprise Overdraft (UPI / transaction-linked)"
+      rationale: "Micro unit with regular UPI receipts — a transaction-linked overdraft fits the cash-flow pattern."
+
+    - id: prod_starter_t3
+      when: ["meta.tier == 3"]
+      name: "Starter Credit Facility (small limit, conduct-based step-up)"
+      rationale: "Begin with a small conduct-based limit that grows as banking history builds (credit ladder)."
+
+    - id: prod_term_cgt_conservative
+      when: ["band == B"]
+      name: "MSME Term Loan (CGTMSE-backed)"
+      rationale: "Approvable with guarantee support; structure the facility conservatively given thinner cushion."
+
+    - id: prod_starter_default
+      when: ["band == C"]
+      name: "Starter Credit Facility (small limit, monitored)"
+      rationale: "Marginal profile — a small starter limit with active monitoring is the prudent entry point."
+
+  fallback:
+    name: "Manual review recommended"
+    rationale: "Profile does not cleanly match a standard product — refer for manual assessment."

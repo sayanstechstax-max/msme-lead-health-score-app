@@ -1,0 +1,606 @@
+enterprise_id,name,persona,tier,constitution,has_gst,has_epfo,gst_declared_annual,bank_credits_annual,requested_loan
+27AASUN1234A1Z5,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39466112.64,35002994.68,5000000
+HE000010000Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40172924.78,34646838.95,5000000
+HE000020001Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39374719.98,35221580.66,5000000
+HE000030002Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38988452.01,36659391.89,5000000
+HE000040003Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40103597.95,34174389.81,5000000
+HE000050004Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39855748.27,33891138.64,5000000
+HE000060005Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39533298.62,35093413.58,5000000
+HE000070006Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39040047.05,35027949.17,5000000
+HE000080007Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40029937.46,33909657.51,5000000
+HE000090008Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39695689.39,36780962.1,5000000
+HE000100009Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38898869.21,34721495.46,5000000
+HE000110010Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39475171.59,34257483.48,5000000
+HE000120011Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39811833.97,35428912.09,5000000
+HE000130012Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39557334.04,35514932.87,5000000
+HE000140013Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39613019.93,36144007.0,5000000
+HE000150014Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39502482.26,36822918.33,5000000
+HE000160015Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39503358.59,36410470.83,5000000
+HE000170016Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39915640.04,34764637.59,5000000
+HE000180017Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39952617.72,34817307.98,5000000
+HE000190018Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39601059.44,36100584.77,5000000
+HE000200019Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39824097.16,31662321.96,5000000
+HE000210020Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39454447.35,32179782.69,5000000
+HE000220021Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39153180.69,36725752.56,5000000
+HE000230022Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40074574.55,33412143.29,5000000
+HE000240023Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39045174.85,35505713.06,5000000
+HE000250024Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39152828.06,31908386.25,5000000
+HE000260025Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39278321.84,30908777.09,5000000
+HE000270026Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40275210.4,34101406.99,5000000
+HE000280027Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39566496.15,33159013.44,5000000
+HE000290028Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40174630.85,36313725.76,5000000
+HE000300029Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39553897.7,35860103.19,5000000
+HE000310030Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39583875.84,37044429.19,5000000
+HE000320031Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39849275.24,35283654.55,5000000
+HE000330032Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39886633.46,33650168.35,5000000
+HE000340033Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39652614.41,35338580.74,5000000
+HE000350034Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39290861.08,33518274.71,5000000
+HE000360035Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40477509.28,36589693.13,5000000
+HE000370036Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39693381.73,33941129.0,5000000
+HE000380037Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39222361.98,35708224.53,5000000
+HE000390038Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39579535.64,32740372.15,5000000
+HE000400039Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39881501.32,33638152.51,5000000
+HE000410040Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39254291.98,35532461.84,5000000
+HE000420041Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39172005.5,34996762.41,5000000
+HE000430042Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39051384.89,37248083.48,5000000
+HE000440043Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38840407.33,33167167.08,5000000
+HE000450044Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39343760.8,32894254.14,5000000
+HE000460045Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40058285.39,32920587.99,5000000
+HE000470046Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40295129.43,33932230.03,5000000
+HE000480047Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39338881.01,36235668.73,5000000
+HE000490048Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39212292.61,34927822.84,5000000
+HE000500049Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39645939.47,33446278.23,5000000
+HE000510050Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38877377.45,35856281.64,5000000
+HE000520051Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39846669.13,37660797.58,5000000
+HE000530052Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39869641.15,37326445.19,5000000
+HE000540053Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39570079.54,32575070.53,5000000
+HE000550054Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38681908.98,35954714.33,5000000
+HE000560055Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39631523.79,35758741.7,5000000
+HE000570056Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39635745.96,33451030.85,5000000
+HE000580057Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39921555.41,32377481.55,5000000
+HE000590058Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39577483.5,35270422.48,5000000
+HE000600059Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39497540.84,36287109.48,5000000
+HE000610060Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39567649.79,36581353.7,5000000
+HE000620061Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39569847.92,34597640.45,5000000
+HE000630062Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40219221.55,32269648.37,5000000
+HE000640063Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39855786.11,35082455.36,5000000
+HE000650064Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39265897.55,34148221.24,5000000
+HE000660065Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39413053.35,36702469.21,5000000
+HE000670066Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39425063.29,33038111.6,5000000
+HE000680067Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39496469.34,33451751.33,5000000
+HE000690068Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39065216.97,37038572.52,5000000
+HE000700069Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39561687.2,36184489.02,5000000
+HE000710070Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39707318.95,31345746.17,5000000
+HE000720071Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39633619.3,35513152.75,5000000
+HE000730072Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38986924.76,34622771.8,5000000
+HE000740073Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40095887.98,35899716.29,5000000
+HE000750074Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39548554.27,34965218.54,5000000
+HE000760075Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38548212.77,31448441.14,5000000
+HE000770076Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38985322.93,35343428.4,5000000
+HE000780077Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38870366.17,35022510.34,5000000
+HE000790078Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39933557.58,36201346.64,5000000
+HE000800079Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39473000.09,34253658.95,5000000
+HE000810080Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39888978.95,36386670.49,5000000
+HE000820081Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38873825.63,37591334.58,5000000
+HE000830082Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39324514.0,36455013.1,5000000
+HE000840083Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39317281.15,34818666.98,5000000
+HE000850084Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39873323.84,36626356.55,5000000
+HE000860085Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39374182.92,33164403.31,5000000
+HE000870086Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39360774.57,35781353.19,5000000
+HE000880087Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39986003.69,34097897.07,5000000
+HE000890088Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39269301.47,34391980.84,5000000
+HE000900089Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39783786.18,36803874.73,5000000
+HE000910090Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39482528.43,33035594.65,5000000
+HE000920091Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38769734.81,31674278.61,5000000
+HE000930092Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39923049.13,33637158.78,5000000
+HE000940093Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39532196.44,34872556.4,5000000
+HE000950094Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39518860.84,34559007.42,5000000
+HE000960095Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39412079.32,33425144.63,5000000
+HE000970096Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39063466.42,35773500.38,5000000
+HE000980097Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39479164.7,32833957.97,5000000
+HE000990098Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39360716.79,35215985.92,5000000
+HE001000099Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39986473.49,34971338.5,5000000
+HE001010100Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39400141.27,35347990.15,5000000
+HE001020101Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39514086.96,31842410.21,5000000
+HE001030102Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39803274.07,33702327.02,5000000
+HE001040103Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39027999.84,37010060.1,5000000
+HE001050104Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39293198.98,32139358.89,5000000
+HE001060105Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39489432.46,36327188.62,5000000
+HE001070106Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,38422582.99,35432251.32,5000000
+HE001080107Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39251376.34,33568589.34,5000000
+HE001090108Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39961697.26,33702955.95,5000000
+HE001100109Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39938841.17,34706280.69,5000000
+HE001110110Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39323152.34,34361568.54,5000000
+HE001120111Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39886604.76,32980339.93,5000000
+HE001130112Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39782834.8,33348354.85,5000000
+HE001140113Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,40018893.24,33377369.87,5000000
+HE001150114Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39782987.14,37155600.06,5000000
+HE001160115Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39886476.02,34514900.84,5000000
+HE001170116Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39661602.78,33612555.08,5000000
+HE001180117Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39392323.94,36354606.56,5000000
+HE001190118Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39900278.68,34726937.63,5000000
+HE001200119Z,Sunrise Industries,healthy_tier1,1,Private Limited Company,True,True,39177097.82,33263735.37,5000000
+19AAXPM4521F1ZQ,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8715536.3,7296308.31,800000
+SE001220000Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8706218.63,7520145.09,800000
+SE001230001Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8794243.7,6503656.76,800000
+SE001240002Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8625841.75,7642167.1,800000
+SE001250003Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8780803.19,7441694.32,800000
+SE001260004Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8850946.14,7628139.24,800000
+SE001270005Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8755306.67,6949483.72,800000
+SE001280006Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8814122.4,7103725.42,800000
+SE001290007Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8880215.62,7483295.69,800000
+SE001300008Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8616697.01,7401086.0,800000
+SE001310009Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8744082.01,7538334.58,800000
+SE001320010Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8713906.68,7213433.89,800000
+SE001330011Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8855685.0,7322042.58,800000
+SE001340012Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8672374.99,7770390.61,800000
+SE001350013Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8885077.84,7261103.74,800000
+SE001360014Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8931725.28,7481951.48,800000
+SE001370015Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8885821.63,7163954.17,800000
+SE001380016Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8724105.55,7265442.22,800000
+SE001390017Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8607651.48,7365503.4,800000
+SE001400018Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8806726.48,7082307.26,800000
+SE001410019Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8854076.42,7352670.15,800000
+SE001420020Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8848795.58,7214416.41,800000
+SE001430021Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8819306.31,7306727.27,800000
+SE001440022Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8802142.38,7584115.71,800000
+SE001450023Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8902301.82,7156080.7,800000
+SE001460024Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8766442.83,7812627.33,800000
+SE001470025Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8641628.06,7480172.37,800000
+SE001480026Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8890194.69,6949196.6,800000
+SE001490027Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8773516.93,7162142.14,800000
+SE001500028Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8751158.57,7379074.03,800000
+SE001510029Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8832201.89,7221385.98,800000
+SE001520030Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8744436.18,6748487.63,800000
+SE001530031Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8781879.37,6907928.01,800000
+SE001540032Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8816290.68,7587285.87,800000
+SE001550033Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8656249.02,7404116.92,800000
+SE001560034Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8862197.5,7063667.69,800000
+SE001570035Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8753699.95,7816488.52,800000
+SE001580036Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8694795.45,7658099.28,800000
+SE001590037Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8908628.74,7207226.13,800000
+SE001600038Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8825162.06,7779913.44,800000
+SE001610039Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8769926.39,7090560.84,800000
+SE001620040Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8741586.14,7253197.81,800000
+SE001630041Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8847083.9,7869578.53,800000
+SE001640042Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8780677.38,8022770.45,800000
+SE001650043Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8900467.7,7461307.57,800000
+SE001660044Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8833360.45,7125057.23,800000
+SE001670045Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8864732.42,8043979.72,800000
+SE001680046Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8889709.04,7712865.34,800000
+SE001690047Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8781384.1,7536813.78,800000
+SE001700048Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8821868.18,7552377.91,800000
+SE001710049Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8689454.55,7673360.57,800000
+SE001720050Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8731873.36,7715319.66,800000
+SE001730051Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8721225.54,6935376.62,800000
+SE001740052Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8713268.2,7205899.41,800000
+SE001750053Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8896339.93,7080847.98,800000
+SE001760054Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8717169.86,7283025.86,800000
+SE001770055Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8775418.64,7440343.91,800000
+SE001780056Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8774511.39,7110639.15,800000
+SE001790057Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8939896.68,7127514.46,800000
+SE001800058Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8728206.34,7306194.33,800000
+SE001810059Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8894225.52,7910624.12,800000
+SE001820060Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8795837.64,7841497.1,800000
+SE001830061Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8716661.38,8188638.13,800000
+SE001840062Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8614480.41,7393927.69,800000
+SE001850063Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8813378.62,7359553.08,800000
+SE001860064Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8756467.61,7220362.21,800000
+SE001870065Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8861671.62,7981687.21,800000
+SE001880066Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8645227.08,7279910.68,800000
+SE001890067Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8884070.64,6995867.76,800000
+SE001900068Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8904587.03,7312281.51,800000
+SE001910069Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8946148.62,7560488.3,800000
+SE001920070Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8809383.5,7380214.16,800000
+SE001930071Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8776155.54,7348510.51,800000
+SE001940072Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8724993.93,7601458.42,800000
+SE001950073Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8756342.73,7405322.2,800000
+SE001960074Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8646813.03,7610127.77,800000
+SE001970075Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8845262.12,7413046.26,800000
+SE001980076Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8792866.52,6807493.71,800000
+SE001990077Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8832154.4,7825620.24,800000
+SE002000078Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8953712.38,7356361.87,800000
+SE002010079Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8979140.96,7316652.09,800000
+SE002020080Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8845700.55,7246791.77,800000
+SE002030081Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8676867.09,7483200.13,800000
+SE002040082Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8906468.7,7431725.71,800000
+SE002050083Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8853992.01,6819251.47,800000
+SE002060084Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8954912.23,7087472.07,800000
+SE002070085Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8746354.99,6998843.94,800000
+SE002080086Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8858795.81,7479309.96,800000
+SE002090087Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8910408.5,6975752.12,800000
+SE002100088Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8857527.79,7336343.78,800000
+SE002110089Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8696047.39,7599086.13,800000
+SE002120090Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8802971.6,7334368.88,800000
+SE002130091Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8850793.8,7362845.37,800000
+SE002140092Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8890946.76,7509800.2,800000
+SE002150093Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8813097.66,7129715.2,800000
+SE002160094Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8883151.42,7250488.59,800000
+SE002170095Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8862355.94,7186668.68,800000
+SE002180096Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8832858.23,7377558.04,800000
+SE002190097Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8893670.08,7265466.09,800000
+SE002200098Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8769690.01,7141085.05,800000
+SE002210099Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8774315.29,7639968.08,800000
+SE002220100Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8797198.03,7122936.36,800000
+SE002230101Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8935032.2,7695072.47,800000
+SE002240102Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8807147.46,7348592.29,800000
+SE002250103Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8715646.6,7541852.64,800000
+SE002260104Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8709334.06,8050948.57,800000
+SE002270105Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8849043.71,7391008.46,800000
+SE002280106Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8745386.3,7640089.37,800000
+SE002290107Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8722490.15,7448963.13,800000
+SE002300108Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8753024.59,8040557.08,800000
+SE002310109Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8786590.1,7440570.66,800000
+SE002320110Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8842746.26,7744954.43,800000
+SE002330111Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8751546.02,7938858.75,800000
+SE002340112Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8812126.2,7602026.38,800000
+SE002350113Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8836721.46,7755150.34,800000
+SE002360114Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8632131.81,7632676.35,800000
+SE002370115Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8743112.52,7306890.05,800000
+SE002380116Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8584060.55,7729663.93,800000
+SE002390117Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8758562.38,7540969.17,800000
+SE002400118Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8834434.99,7515393.5,800000
+SE002410119Z,Meera Fabrication Works,seasonal_tier2,2,Proprietorship,True,False,8726030.53,7126312.95,800000
+29AALAK7788K1ZP,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2807963.5,150000
+TH002430000Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2864261.94,150000
+TH002440001Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2670195.01,150000
+TH002450002Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2673505.62,150000
+TH002460003Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2551480.87,150000
+TH002470004Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2829896.91,150000
+TH002480005Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2794823.05,150000
+TH002490006Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2831869.4,150000
+TH002500007Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2832851.94,150000
+TH002510008Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2808645.69,150000
+TH002520009Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2633312.86,150000
+TH002530010Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2459302.62,150000
+TH002540011Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2844487.02,150000
+TH002550012Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2615870.95,150000
+TH002560013Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2883947.42,150000
+TH002570014Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2741399.11,150000
+TH002580015Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2504671.66,150000
+TH002590016Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2594099.4,150000
+TH002600017Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2550601.32,150000
+TH002610018Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2917000.55,150000
+TH002620019Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2704116.79,150000
+TH002630020Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2705055.95,150000
+TH002640021Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2669357.61,150000
+TH002650022Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2596311.78,150000
+TH002660023Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2470866.6,150000
+TH002670024Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2948878.0,150000
+TH002680025Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2625268.28,150000
+TH002690026Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2645478.78,150000
+TH002700027Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2689745.38,150000
+TH002710028Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2510170.26,150000
+TH002720029Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2759466.03,150000
+TH002730030Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2656351.56,150000
+TH002740031Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2577178.09,150000
+TH002750032Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2644644.46,150000
+TH002760033Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2665345.09,150000
+TH002770034Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2541532.38,150000
+TH002780035Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2762439.64,150000
+TH002790036Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2697293.56,150000
+TH002800037Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2725434.48,150000
+TH002810038Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2776723.02,150000
+TH002820039Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2776386.95,150000
+TH002830040Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2788042.71,150000
+TH002840041Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2620111.65,150000
+TH002850042Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2721108.48,150000
+TH002860043Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2831096.23,150000
+TH002870044Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2560231.24,150000
+TH002880045Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2750360.86,150000
+TH002890046Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2930721.39,150000
+TH002900047Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2717529.33,150000
+TH002910048Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2728824.03,150000
+TH002920049Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2638721.0,150000
+TH002930050Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2825164.77,150000
+TH002940051Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2686551.87,150000
+TH002950052Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2740552.09,150000
+TH002960053Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2799739.6,150000
+TH002970054Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2814578.05,150000
+TH002980055Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2650550.13,150000
+TH002990056Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2759414.96,150000
+TH003000057Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2724325.61,150000
+TH003010058Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2659036.15,150000
+TH003020059Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2775196.63,150000
+TH003030060Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2575356.6,150000
+TH003040061Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2844141.62,150000
+TH003050062Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2769827.0,150000
+TH003060063Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2802363.24,150000
+TH003070064Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2687274.95,150000
+TH003080065Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2815213.33,150000
+TH003090066Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2749027.15,150000
+TH003100067Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2790933.45,150000
+TH003110068Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2844470.71,150000
+TH003120069Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2805955.03,150000
+TH003130070Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2711286.86,150000
+TH003140071Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2768327.81,150000
+TH003150072Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2711018.42,150000
+TH003160073Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2694231.19,150000
+TH003170074Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2697849.43,150000
+TH003180075Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2674329.81,150000
+TH003190076Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2956421.22,150000
+TH003200077Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2700209.17,150000
+TH003210078Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2684468.75,150000
+TH003220079Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2720445.71,150000
+TH003230080Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2962077.68,150000
+TH003240081Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2584831.81,150000
+TH003250082Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2821131.79,150000
+TH003260083Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2889690.19,150000
+TH003270084Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2743206.59,150000
+TH003280085Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2672909.59,150000
+TH003290086Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2501701.68,150000
+TH003300087Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2781760.65,150000
+TH003310088Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2893174.4,150000
+TH003320089Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2779888.43,150000
+TH003330090Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2832274.51,150000
+TH003340091Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2825324.57,150000
+TH003350092Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2606783.89,150000
+TH003360093Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2854420.74,150000
+TH003370094Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2653394.21,150000
+TH003380095Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2621171.68,150000
+TH003390096Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2565627.2,150000
+TH003400097Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2776962.9,150000
+TH003410098Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2640628.73,150000
+TH003420099Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2502451.22,150000
+TH003430100Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2690078.55,150000
+TH003440101Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2794275.0,150000
+TH003450102Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2576664.73,150000
+TH003460103Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2840361.43,150000
+TH003470104Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2594565.56,150000
+TH003480105Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2632337.06,150000
+TH003490106Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2621054.07,150000
+TH003500107Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2951400.5,150000
+TH003510108Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2961718.46,150000
+TH003520109Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2754638.27,150000
+TH003530110Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2606482.35,150000
+TH003540111Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2622455.33,150000
+TH003550112Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2717748.12,150000
+TH003560113Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2623683.95,150000
+TH003570114Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2594516.95,150000
+TH003580115Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2730195.17,150000
+TH003590116Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2881476.93,150000
+TH003600117Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2536951.83,150000
+TH003610118Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2690082.29,150000
+TH003620119Z,Lakshmi Kirana Store,thin_tier3,3,Proprietorship,False,False,0,2928001.01,150000
+07AAPRA3344T1ZL,Prakash Traders,deteriorating,2,Partnership,True,False,9743127.66,8911807.68,1200000
+DE003640000Z,Prakash Traders,deteriorating,2,Partnership,True,False,9813259.32,10310729.2,1200000
+DE003650001Z,Prakash Traders,deteriorating,2,Partnership,True,False,9696954.27,9635191.65,1200000
+DE003660002Z,Prakash Traders,deteriorating,2,Partnership,True,False,9824384.6,9661533.77,1200000
+DE003670003Z,Prakash Traders,deteriorating,2,Partnership,True,False,9689900.1,9764113.52,1200000
+DE003680004Z,Prakash Traders,deteriorating,2,Partnership,True,False,9755755.86,10276475.23,1200000
+DE003690005Z,Prakash Traders,deteriorating,2,Partnership,True,False,9685842.83,9905253.27,1200000
+DE003700006Z,Prakash Traders,deteriorating,2,Partnership,True,False,9873149.98,9575556.93,1200000
+DE003710007Z,Prakash Traders,deteriorating,2,Partnership,True,False,9651477.09,9294918.01,1200000
+DE003720008Z,Prakash Traders,deteriorating,2,Partnership,True,False,9753569.18,9603125.77,1200000
+DE003730009Z,Prakash Traders,deteriorating,2,Partnership,True,False,9630602.7,9275029.1,1200000
+DE003740010Z,Prakash Traders,deteriorating,2,Partnership,True,False,9793855.31,9281399.61,1200000
+DE003750011Z,Prakash Traders,deteriorating,2,Partnership,True,False,9666817.23,10382748.45,1200000
+DE003760012Z,Prakash Traders,deteriorating,2,Partnership,True,False,9822725.96,10095062.87,1200000
+DE003770013Z,Prakash Traders,deteriorating,2,Partnership,True,False,9753070.0,9272409.28,1200000
+DE003780014Z,Prakash Traders,deteriorating,2,Partnership,True,False,9769871.51,9854899.76,1200000
+DE003790015Z,Prakash Traders,deteriorating,2,Partnership,True,False,9858538.83,9935598.55,1200000
+DE003800016Z,Prakash Traders,deteriorating,2,Partnership,True,False,9879752.98,9268651.67,1200000
+DE003810017Z,Prakash Traders,deteriorating,2,Partnership,True,False,9863154.0,9638708.96,1200000
+DE003820018Z,Prakash Traders,deteriorating,2,Partnership,True,False,9689430.03,10083388.31,1200000
+DE003830019Z,Prakash Traders,deteriorating,2,Partnership,True,False,9779880.67,9630818.5,1200000
+DE003840020Z,Prakash Traders,deteriorating,2,Partnership,True,False,9616703.91,10245135.8,1200000
+DE003850021Z,Prakash Traders,deteriorating,2,Partnership,True,False,9571647.62,10157964.89,1200000
+DE003860022Z,Prakash Traders,deteriorating,2,Partnership,True,False,9714182.36,9434025.32,1200000
+DE003870023Z,Prakash Traders,deteriorating,2,Partnership,True,False,9599518.13,9831862.04,1200000
+DE003880024Z,Prakash Traders,deteriorating,2,Partnership,True,False,9831712.39,9993456.62,1200000
+DE003890025Z,Prakash Traders,deteriorating,2,Partnership,True,False,9871125.66,10459733.3,1200000
+DE003900026Z,Prakash Traders,deteriorating,2,Partnership,True,False,9635080.82,9422904.87,1200000
+DE003910027Z,Prakash Traders,deteriorating,2,Partnership,True,False,9790657.57,10220617.36,1200000
+DE003920028Z,Prakash Traders,deteriorating,2,Partnership,True,False,9677208.85,9950185.33,1200000
+DE003930029Z,Prakash Traders,deteriorating,2,Partnership,True,False,9692299.27,10516177.57,1200000
+DE003940030Z,Prakash Traders,deteriorating,2,Partnership,True,False,9775212.49,9531285.26,1200000
+DE003950031Z,Prakash Traders,deteriorating,2,Partnership,True,False,9842443.41,9618226.32,1200000
+DE003960032Z,Prakash Traders,deteriorating,2,Partnership,True,False,9937700.76,10096496.81,1200000
+DE003970033Z,Prakash Traders,deteriorating,2,Partnership,True,False,9986305.22,9968507.46,1200000
+DE003980034Z,Prakash Traders,deteriorating,2,Partnership,True,False,9711118.96,10250974.02,1200000
+DE003990035Z,Prakash Traders,deteriorating,2,Partnership,True,False,9799990.87,9911624.05,1200000
+DE004000036Z,Prakash Traders,deteriorating,2,Partnership,True,False,9772617.06,8731310.28,1200000
+DE004010037Z,Prakash Traders,deteriorating,2,Partnership,True,False,9827829.24,9487931.72,1200000
+DE004020038Z,Prakash Traders,deteriorating,2,Partnership,True,False,9684515.5,9712402.62,1200000
+DE004030039Z,Prakash Traders,deteriorating,2,Partnership,True,False,9488925.56,10014751.37,1200000
+DE004040040Z,Prakash Traders,deteriorating,2,Partnership,True,False,9761674.69,10280512.97,1200000
+DE004050041Z,Prakash Traders,deteriorating,2,Partnership,True,False,9744322.99,9869976.28,1200000
+DE004060042Z,Prakash Traders,deteriorating,2,Partnership,True,False,9610717.5,9993732.49,1200000
+DE004070043Z,Prakash Traders,deteriorating,2,Partnership,True,False,9607828.61,10302835.53,1200000
+DE004080044Z,Prakash Traders,deteriorating,2,Partnership,True,False,9733070.45,9854057.69,1200000
+DE004090045Z,Prakash Traders,deteriorating,2,Partnership,True,False,9631722.66,9995393.9,1200000
+DE004100046Z,Prakash Traders,deteriorating,2,Partnership,True,False,9692104.77,10622844.33,1200000
+DE004110047Z,Prakash Traders,deteriorating,2,Partnership,True,False,9793770.28,9629699.65,1200000
+DE004120048Z,Prakash Traders,deteriorating,2,Partnership,True,False,9757886.63,9291472.94,1200000
+DE004130049Z,Prakash Traders,deteriorating,2,Partnership,True,False,9754133.87,10384287.77,1200000
+DE004140050Z,Prakash Traders,deteriorating,2,Partnership,True,False,9864523.43,10108983.6,1200000
+DE004150051Z,Prakash Traders,deteriorating,2,Partnership,True,False,9817354.76,10151953.02,1200000
+DE004160052Z,Prakash Traders,deteriorating,2,Partnership,True,False,9890720.38,9922865.48,1200000
+DE004170053Z,Prakash Traders,deteriorating,2,Partnership,True,False,9697688.09,9898728.41,1200000
+DE004180054Z,Prakash Traders,deteriorating,2,Partnership,True,False,9660971.62,9553505.37,1200000
+DE004190055Z,Prakash Traders,deteriorating,2,Partnership,True,False,9744543.51,10241573.61,1200000
+DE004200056Z,Prakash Traders,deteriorating,2,Partnership,True,False,9675170.02,9299440.67,1200000
+DE004210057Z,Prakash Traders,deteriorating,2,Partnership,True,False,9808403.29,9579614.35,1200000
+DE004220058Z,Prakash Traders,deteriorating,2,Partnership,True,False,9734134.23,9855743.07,1200000
+DE004230059Z,Prakash Traders,deteriorating,2,Partnership,True,False,9671164.44,9775794.5,1200000
+DE004240060Z,Prakash Traders,deteriorating,2,Partnership,True,False,9661406.33,9829621.47,1200000
+DE004250061Z,Prakash Traders,deteriorating,2,Partnership,True,False,9698276.91,10563345.45,1200000
+DE004260062Z,Prakash Traders,deteriorating,2,Partnership,True,False,9594989.91,9172582.1,1200000
+DE004270063Z,Prakash Traders,deteriorating,2,Partnership,True,False,9677980.99,10741744.58,1200000
+DE004280064Z,Prakash Traders,deteriorating,2,Partnership,True,False,9875230.13,10660453.83,1200000
+DE004290065Z,Prakash Traders,deteriorating,2,Partnership,True,False,9871732.11,11151861.87,1200000
+DE004300066Z,Prakash Traders,deteriorating,2,Partnership,True,False,9866819.05,9382312.68,1200000
+DE004310067Z,Prakash Traders,deteriorating,2,Partnership,True,False,9857876.59,10095441.26,1200000
+DE004320068Z,Prakash Traders,deteriorating,2,Partnership,True,False,9829930.32,10251289.44,1200000
+DE004330069Z,Prakash Traders,deteriorating,2,Partnership,True,False,9761956.56,9411941.2,1200000
+DE004340070Z,Prakash Traders,deteriorating,2,Partnership,True,False,9705356.1,10037715.0,1200000
+DE004350071Z,Prakash Traders,deteriorating,2,Partnership,True,False,9603022.25,9687791.57,1200000
+DE004360072Z,Prakash Traders,deteriorating,2,Partnership,True,False,9786278.04,9282758.4,1200000
+DE004370073Z,Prakash Traders,deteriorating,2,Partnership,True,False,9856568.54,10192976.81,1200000
+DE004380074Z,Prakash Traders,deteriorating,2,Partnership,True,False,9782657.82,10185036.95,1200000
+DE004390075Z,Prakash Traders,deteriorating,2,Partnership,True,False,9952444.67,9628203.96,1200000
+DE004400076Z,Prakash Traders,deteriorating,2,Partnership,True,False,9756477.81,9567662.87,1200000
+DE004410077Z,Prakash Traders,deteriorating,2,Partnership,True,False,9776643.03,10443299.04,1200000
+DE004420078Z,Prakash Traders,deteriorating,2,Partnership,True,False,9746040.47,11229197.14,1200000
+DE004430079Z,Prakash Traders,deteriorating,2,Partnership,True,False,9727565.47,9556176.71,1200000
+DE004440080Z,Prakash Traders,deteriorating,2,Partnership,True,False,9754094.71,9303789.37,1200000
+DE004450081Z,Prakash Traders,deteriorating,2,Partnership,True,False,9587026.66,8879537.92,1200000
+DE004460082Z,Prakash Traders,deteriorating,2,Partnership,True,False,9735190.22,10702005.59,1200000
+DE004470083Z,Prakash Traders,deteriorating,2,Partnership,True,False,9702327.19,9217222.97,1200000
+DE004480084Z,Prakash Traders,deteriorating,2,Partnership,True,False,9658678.38,9626320.99,1200000
+DE004490085Z,Prakash Traders,deteriorating,2,Partnership,True,False,9750540.04,10245138.5,1200000
+DE004500086Z,Prakash Traders,deteriorating,2,Partnership,True,False,9802893.74,9639878.47,1200000
+DE004510087Z,Prakash Traders,deteriorating,2,Partnership,True,False,9790413.77,9716062.62,1200000
+DE004520088Z,Prakash Traders,deteriorating,2,Partnership,True,False,9716566.11,10112645.9,1200000
+DE004530089Z,Prakash Traders,deteriorating,2,Partnership,True,False,9720433.86,9372043.3,1200000
+DE004540090Z,Prakash Traders,deteriorating,2,Partnership,True,False,9762553.4,10022100.74,1200000
+DE004550091Z,Prakash Traders,deteriorating,2,Partnership,True,False,9596293.86,9965879.78,1200000
+DE004560092Z,Prakash Traders,deteriorating,2,Partnership,True,False,9636177.78,10308135.44,1200000
+DE004570093Z,Prakash Traders,deteriorating,2,Partnership,True,False,9844511.53,9237994.75,1200000
+DE004580094Z,Prakash Traders,deteriorating,2,Partnership,True,False,9746640.27,9477711.73,1200000
+DE004590095Z,Prakash Traders,deteriorating,2,Partnership,True,False,9997221.08,9722201.19,1200000
+DE004600096Z,Prakash Traders,deteriorating,2,Partnership,True,False,9704549.49,10495082.5,1200000
+DE004610097Z,Prakash Traders,deteriorating,2,Partnership,True,False,9702086.73,9624306.5,1200000
+DE004620098Z,Prakash Traders,deteriorating,2,Partnership,True,False,9697400.27,9236208.59,1200000
+DE004630099Z,Prakash Traders,deteriorating,2,Partnership,True,False,9906265.02,10153434.85,1200000
+DE004640100Z,Prakash Traders,deteriorating,2,Partnership,True,False,9705744.95,9464668.82,1200000
+DE004650101Z,Prakash Traders,deteriorating,2,Partnership,True,False,9869312.58,9800866.03,1200000
+DE004660102Z,Prakash Traders,deteriorating,2,Partnership,True,False,9660453.14,9648613.1,1200000
+DE004670103Z,Prakash Traders,deteriorating,2,Partnership,True,False,9970297.74,9894655.08,1200000
+DE004680104Z,Prakash Traders,deteriorating,2,Partnership,True,False,9681551.47,9272350.01,1200000
+DE004690105Z,Prakash Traders,deteriorating,2,Partnership,True,False,9704018.07,10087572.21,1200000
+DE004700106Z,Prakash Traders,deteriorating,2,Partnership,True,False,9759311.88,9586263.28,1200000
+DE004710107Z,Prakash Traders,deteriorating,2,Partnership,True,False,9756909.63,9986495.71,1200000
+DE004720108Z,Prakash Traders,deteriorating,2,Partnership,True,False,9691643.35,10022497.98,1200000
+DE004730109Z,Prakash Traders,deteriorating,2,Partnership,True,False,9747956.32,8303929.78,1200000
+DE004740110Z,Prakash Traders,deteriorating,2,Partnership,True,False,9776285.61,9648571.8,1200000
+DE004750111Z,Prakash Traders,deteriorating,2,Partnership,True,False,9643799.84,9881587.36,1200000
+DE004760112Z,Prakash Traders,deteriorating,2,Partnership,True,False,9741799.27,9663744.31,1200000
+DE004770113Z,Prakash Traders,deteriorating,2,Partnership,True,False,9850839.38,9394702.58,1200000
+DE004780114Z,Prakash Traders,deteriorating,2,Partnership,True,False,9888538.19,10321160.07,1200000
+DE004790115Z,Prakash Traders,deteriorating,2,Partnership,True,False,9781303.06,9862864.62,1200000
+DE004800116Z,Prakash Traders,deteriorating,2,Partnership,True,False,9674439.9,9928506.44,1200000
+DE004810117Z,Prakash Traders,deteriorating,2,Partnership,True,False,9971970.36,9555421.8,1200000
+DE004820118Z,Prakash Traders,deteriorating,2,Partnership,True,False,9756523.31,10520542.63,1200000
+DE004830119Z,Prakash Traders,deteriorating,2,Partnership,True,False,9713253.18,9979675.48,1200000
+24AAAPX9900Q1ZR,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13388582.99,5955851.9,1500000
+FR004850000Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13069931.83,5545608.11,1500000
+FR004860001Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13009897.17,6080208.44,1500000
+FR004870002Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13240208.96,5897449.21,1500000
+FR004880003Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13026635.7,5747064.45,1500000
+FR004890004Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12801181.91,5763228.42,1500000
+FR004900005Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13270276.77,5954629.63,1500000
+FR004910006Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12608422.09,5645082.38,1500000
+FR004920007Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12970818.16,6045315.58,1500000
+FR004930008Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12892600.84,5377040.9,1500000
+FR004940009Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13126101.59,5584905.79,1500000
+FR004950010Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12914156.34,5413896.2,1500000
+FR004960011Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13351430.65,6007576.08,1500000
+FR004970012Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12667366.42,6139853.25,1500000
+FR004980013Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13004507.86,5132303.67,1500000
+FR004990014Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12847859.2,5058852.34,1500000
+FR005000015Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13160641.73,6014578.91,1500000
+FR005010016Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13249594.86,5940593.77,1500000
+FR005020017Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13049689.32,5945563.02,1500000
+FR005030018Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12760051.27,5669631.6,1500000
+FR005040019Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13142290.65,5627584.44,1500000
+FR005050020Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13434371.96,5665100.34,1500000
+FR005060021Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13099118.52,5505794.22,1500000
+FR005070022Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13188100.25,5616658.14,1500000
+FR005080023Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12907208.05,5672721.6,1500000
+FR005090024Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13210453.74,6081522.48,1500000
+FR005100025Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13351606.29,5726549.58,1500000
+FR005110026Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12927557.92,5378029.42,1500000
+FR005120027Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12822457.89,5609942.87,1500000
+FR005130028Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13046206.51,5592393.86,1500000
+FR005140029Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13103230.53,5499681.29,1500000
+FR005150030Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13063932.25,5318768.76,1500000
+FR005160031Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13039624.2,5891758.2,1500000
+FR005170032Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13316891.99,5391694.83,1500000
+FR005180033Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13060634.39,5763999.25,1500000
+FR005190034Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13114162.02,5427411.91,1500000
+FR005200035Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12900075.94,5156977.77,1500000
+FR005210036Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13115185.95,5994885.52,1500000
+FR005220037Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13207309.24,5869339.03,1500000
+FR005230038Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13266506.93,5926530.09,1500000
+FR005240039Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12952686.47,5542733.07,1500000
+FR005250040Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13468532.03,5574915.56,1500000
+FR005260041Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12659227.75,5661776.96,1500000
+FR005270042Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13090816.83,5288207.83,1500000
+FR005280043Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12988226.85,5540890.18,1500000
+FR005290044Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13279264.82,6055110.78,1500000
+FR005300045Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13112414.54,5686176.62,1500000
+FR005310046Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13001434.88,5500617.66,1500000
+FR005320047Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12796082.81,5998541.18,1500000
+FR005330048Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13307161.24,5452218.16,1500000
+FR005340049Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13034961.94,6004077.83,1500000
+FR005350050Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13324976.03,5747570.83,1500000
+FR005360051Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13066823.77,5598498.27,1500000
+FR005370052Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13334212.65,5760403.36,1500000
+FR005380053Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12936797.44,5732730.39,1500000
+FR005390054Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13325046.37,5789654.33,1500000
+FR005400055Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12788786.87,5467574.5,1500000
+FR005410056Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13120592.91,5751958.54,1500000
+FR005420057Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13032972.84,5932059.94,1500000
+FR005430058Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13054531.15,5552333.05,1500000
+FR005440059Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12941409.59,5672372.04,1500000
+FR005450060Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12894769.09,5641192.79,1500000
+FR005460061Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13142661.83,5611557.95,1500000
+FR005470062Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13178818.42,5569028.63,1500000
+FR005480063Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13452072.72,5734050.3,1500000
+FR005490064Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12887840.44,5631923.21,1500000
+FR005500065Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12984547.58,5640902.17,1500000
+FR005510066Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12819254.47,5560964.48,1500000
+FR005520067Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13158424.35,5709837.94,1500000
+FR005530068Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12855099.82,5638905.62,1500000
+FR005540069Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13114487.99,5565742.18,1500000
+FR005550070Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12839570.05,5669382.01,1500000
+FR005560071Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12949116.03,5643884.81,1500000
+FR005570072Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13073274.63,5607138.73,1500000
+FR005580073Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13466135.01,5907912.92,1500000
+FR005590074Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13281283.56,5688395.52,1500000
+FR005600075Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13155348.02,6065793.87,1500000
+FR005610076Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13103265.35,5384598.75,1500000
+FR005620077Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13030354.42,5585481.99,1500000
+FR005630078Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13032451.05,5733195.66,1500000
+FR005640079Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13130862.93,5705031.3,1500000
+FR005650080Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13241947.9,5695065.91,1500000
+FR005660081Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13372823.9,5610428.72,1500000
+FR005670082Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13159566.36,5805274.65,1500000
+FR005680083Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12904853.58,5524899.16,1500000
+FR005690084Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13037083.97,5730124.41,1500000
+FR005700085Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13057552.66,5682255.98,1500000
+FR005710086Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12951997.7,5930645.49,1500000
+FR005720087Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12930396.16,5663364.47,1500000
+FR005730088Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12930000.39,5452597.31,1500000
+FR005740089Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13429391.03,5452989.38,1500000
+FR005750090Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13160903.22,5730787.4,1500000
+FR005760091Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12845286.81,5563469.81,1500000
+FR005770092Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12824953.12,5662673.35,1500000
+FR005780093Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13007752.98,6003909.88,1500000
+FR005790094Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13270518.03,5795964.98,1500000
+FR005800095Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12954635.05,5504932.43,1500000
+FR005810096Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12913798.03,5717830.19,1500000
+FR005820097Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13148711.07,5793104.41,1500000
+FR005830098Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13260077.77,5734956.23,1500000
+FR005840099Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13022277.87,5428019.29,1500000
+FR005850100Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13614810.48,6014771.39,1500000
+FR005860101Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13257072.11,5386156.74,1500000
+FR005870102Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13451317.63,5706565.03,1500000
+FR005880103Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12883669.86,5832084.35,1500000
+FR005890104Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13084385.42,5372902.11,1500000
+FR005900105Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13318774.57,5712553.4,1500000
+FR005910106Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13075881.33,5651287.25,1500000
+FR005920107Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13190453.83,5361973.08,1500000
+FR005930108Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12977137.94,5402953.45,1500000
+FR005940109Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13254577.25,6114635.9,1500000
+FR005950110Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13455794.02,5567250.35,1500000
+FR005960111Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12809076.65,6059833.35,1500000
+FR005970112Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13210581.13,5420811.59,1500000
+FR005980113Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13197315.04,5787669.96,1500000
+FR005990114Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13272561.28,5498296.18,1500000
+FR006000115Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,13030333.82,5328193.33,1500000
+FR006010116Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12787563.78,5704096.86,1500000
+FR006020117Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12738182.5,5669632.65,1500000
+FR006030118Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12931760.67,5847064.93,1500000
+FR006040119Z,Apex Trading Co.,fraud_apex,2,Private Limited Company,True,False,12892266.85,5530411.17,1500000

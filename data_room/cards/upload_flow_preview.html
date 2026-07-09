@@ -1,0 +1,68 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Upload flow mock</title>
+<style>
+ *{box-sizing:border-box;margin:0;padding:0}
+ body{font-family:'Segoe UI',Arial,sans-serif;background:#F2F6F4;color:#1F2A28;padding:24px}
+ .app{max-width:1000px;margin:0 auto}
+ .sidebar{background:#fff;border-radius:12px;padding:18px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+ .sidebar h3{font-size:13px;color:#5C6B67;text-transform:uppercase;letter-spacing:.4px;margin-bottom:10px}
+ .radio{display:flex;gap:10px;margin-bottom:6px}
+ .radio label{flex:1;padding:9px;border:1px solid #D4DEDA;border-radius:8px;font-size:13px;text-align:center;cursor:pointer}
+ .radio label.on{background:#0B3B36;color:#fff;border-color:#0B3B36;font-weight:600}
+ .title{font-size:24px;font-weight:800;color:#0B3B36;margin-bottom:2px}
+ .cap{color:#5C6B67;font-size:13px;margin-bottom:18px}
+ .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+ .panel{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+ .dlbtn{display:block;width:100%;background:#EDF5F2;color:#0B3B36;border:1px solid #CFE3DB;border-radius:8px;padding:11px;
+   font-size:13px;font-weight:600;margin-bottom:10px;text-align:center}
+ .uploadbox{border:2px dashed #C4D3CD;border-radius:10px;padding:28px;text-align:center;color:#8A9591;font-size:13px}
+ .info{background:#E6F2ED;color:#064236;font-size:12.5px;padding:12px 16px;border-radius:9px;margin-bottom:24px}
+ .divider{text-align:center;color:#AEB9B5;font-size:12px;margin:28px 0 18px;position:relative}
+ .divider:before{content:"";position:absolute;left:0;top:50%;width:44%;height:1px;background:#DCE5E1}
+ .divider:after{content:"";position:absolute;right:0;top:50%;width:44%;height:1px;background:#DCE5E1}
+ .success{background:#E6F2ED;color:#0F6E56;font-weight:700;font-size:14px;padding:11px 16px;border-radius:9px;margin-bottom:16px}
+ .success:before{content:"✓ ";}
+ .cardhead{background:#A32D2D;color:#fff;padding:16px 22px;border-radius:12px 12px 0 0;display:flex;justify-content:space-between;align-items:center}
+ .cardhead h2{font-size:19px} .cardhead .sub{font-size:12px;color:#f3d0d0}
+ .badge{background:#fff;color:#A32D2D;font-weight:800;padding:6px 16px;border-radius:999px;font-size:14px}
+ .cardbody{background:#fff;padding:20px 22px;border-radius:0 0 12px 12px}
+ .gates{background:#FCEBEB;color:#A32D2D;font-weight:700;font-size:13px;padding:10px 14px;border-radius:8px;margin-bottom:14px}
+ .row{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:8px}
+ .metric{flex:1;min-width:130px} .metric .l{font-size:11px;color:#5C6B67;text-transform:uppercase} .metric .v{font-size:22px;font-weight:800}
+ .stamp{font-size:11px;color:#8A9591;text-align:center;margin-top:16px}
+</style></head><body>
+<div class="app">
+  <div class="stamp">▼ STATE 1 — user selects "Upload a document" (before uploading)</div>
+  <div class="sidebar"><h3>Mode</h3>
+    <div class="radio"><label>Browse demo applications</label><label class="on">Upload a document</label></div>
+  </div>
+  <div class="title">Score a document</div>
+  <div class="cap">Upload a sample MSME application document (Account Aggregator JSON format). Download a sample below if you don't have one.</div>
+  <div class="cols">
+    <div class="panel">
+      <div class="dlbtn">⬇ Download sample_application_Meera.json</div>
+      <div class="dlbtn">⬇ Download sample_application_Apex.json</div>
+    </div>
+    <div class="panel"><div class="uploadbox">📎 Drag &amp; drop or browse<br>Upload application document (.json)</div></div>
+  </div>
+  <div class="info">In production, the Account Aggregator delivers these documents automatically. Here, upload a sample to see the engine score it live. Download one on the left to try.</div>
+
+  <div class="divider">AFTER UPLOAD</div>
+  <div class="stamp">▼ STATE 2 — user uploaded sample_application_Apex.json</div>
+  <div class="success">Loaded: Apex Trading Co. — scoring live…</div>
+  <div class="cardhead">
+    <div><h2>Apex Trading Co.</h2><div class="sub">Trading - General · Tier 2 · 24AAAPX9900Q1ZR</div></div>
+    <div class="badge">BAND D</div>
+  </div>
+  <div class="cardbody">
+    <div class="gates">⚠ FRAUD GATES FIRED: GATE_RECON, GATE_CYCLE</div>
+    <div style="font-weight:700;color:#A32D2D;margin-bottom:14px">Decline — refer to fraud review</div>
+    <div class="row">
+      <div class="metric"><div class="l">Composite</div><div class="v" style="color:#A32D2D">35</div></div>
+      <div class="metric"><div class="l">DSCR</div><div class="v" style="color:#A32D2D">0.24</div></div>
+      <div class="metric"><div class="l">Recommended limit</div><div class="v" style="color:#A32D2D">Rs 0</div></div>
+      <div class="metric"><div class="l">Declared vs banked</div><div class="v" style="color:#A32D2D;font-size:15px">only 47% banked</div></div>
+    </div>
+    <div style="font-size:12px;color:#5C6B67;margin-top:10px">…full card continues below: radar, cash-flow chart, peer benchmark, <b>payment-network graph with the red fraud loop</b>, observations, and the credit-appraisal panel — all rendered live from the uploaded file.</div>
+  </div>
+  <div class="stamp">This is a static mock of the Streamlit screens · the live app renders the full interactive card</div>
+</div></body></html>

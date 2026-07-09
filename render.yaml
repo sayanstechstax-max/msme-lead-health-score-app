@@ -1,0 +1,21 @@
+# Render.com blueprint — deploys the whole app as ONE Docker web service.
+# The container builds the React frontend and serves it from the FastAPI backend
+# (same origin), so there is only one public URL and no CORS to configure.
+#
+# To deploy: push this repo to GitHub, then in Render choose
+# "New +" -> "Blueprint" and point it at the repo. Render reads this file.
+
+services:
+  - type: web
+    name: msme-lead-health-score
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: PORT
+        value: 8000
+      # Frontend is served same-origin, so no VITE_API_URL needed.
+      # Lock CORS if you later split frontend/backend:
+      # - key: ALLOWED_ORIGINS
+      #   value: https://your-frontend-domain.com
+    healthCheckPath: /api/health
